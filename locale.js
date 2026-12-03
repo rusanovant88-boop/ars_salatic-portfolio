@@ -3,6 +3,7 @@
 (function initSalaticLanguages(){
   'use strict';
   const russianProjects={
+  "ozon": {"title":"ozon — ozonbiepocalypse","role":"роль: режиссер","paragraphs":["Три года назад мы принесли Ozon идею ролика к Черной пятнице под названием «Озонбиапокалипсис».","Ожившие товары захватывают город, действие разворачивается в четырех локациях. При традиционном продакшне апокалипсис начался бы уже на этапе составления сметы.","С развитием AI-продакшна мы решили достать эту идею из архива и наконец превратить ее в спек-ролик.\n\nМертвые идеи тоже умеют оживать."]},
   "setka": {
     "title": "setka. карьерные джунгли",
     "paragraphs": [
@@ -148,7 +149,7 @@
     if(language==='en')return projects[key];
     const original=projects[key],translation=russianProjects[key];
     // Case names are titles of works, not interface copy: never translate them.
-    return translation?{...original,...translation,title:original.title,role:'роль: старший арт-директор'}:original;
+    return translation?{...original,...translation,title:original.title,role:translation.role||'роль: старший арт-директор'}:original;
   }
   window.salaticLocale={project:getProject,language:()=>language};
   function translateCurrentCase(){
@@ -191,10 +192,11 @@
     const columns=document.querySelectorAll('.works-columns span');
     columns.forEach((node,i)=>node.textContent=ru?['имя файла','роль'][i]:en.column[i]);
     document.querySelectorAll('.works-file > span:nth-child(2)').forEach(el=>{
-      el.textContent=ru?'ст. арт-директор':'sr. art director';
+      const isDirector=el.closest('.works-file').dataset.role==='director';
+      el.textContent=isDirector?(ru?'режиссер':'director'):(ru?'ст. арт-директор':'sr. art director');
     });
     const footer=document.querySelectorAll('.works-footer span');
-    footer.forEach((el,i)=>el.textContent=ru?['17 файлов','выбери файл ↗'][i]:en.footer[i]);
+    footer.forEach((el,i)=>el.textContent=ru?['18 файлов','выбери файл ↗'][i]:en.footer[i]);
     setText('#mobileWorksBack',ru?'← назад':en.back);
     setText('#mobileCaseBack',ru?'← к работам':en.backCase);
     setText('#caseBack',ru?'← к работам':en.caseBack);
@@ -216,7 +218,7 @@
     ];
     for(const [sel,attr,key] of attrs){const el=get(sel);if(el)el.setAttribute(attr,uiStrings[key]);}
     const rowMap={
-      openLitres:'litres',openSetka:'setka',openKion:'kion',
+      openOzon:'ozon',openLitres:'litres',openSetka:'setka',openKion:'kion',
       openTriazavirin:'triazavirin',openDodoMath:'dodoMath',openDixy:'dixy',
       openKazakhstan:'kazakhstan',openAkademichesky:'akademichesky',openDodo:'dodo',
       openAvionero:'avionero',openMikenco:'mikenco',openMitchme:'mitchme',

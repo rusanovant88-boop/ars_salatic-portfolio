@@ -854,6 +854,12 @@ caseStage.addEventListener('click',function(event){
 let casePage=0;
 let activeProject='setka';
 const projects={
+  ozon:{
+    title:"ozon — ozonbiepocalypse",
+    role:'role: director',
+    paragraphs:["three years ago, we pitched a black friday commercial to ozon called “ozonbie apocalypse.”","products coming to life, a city under siege, four locations. with traditional production, the apocalypse would have started with the budget.","with the rise of ai filmmaking, we decided to bring this idea out of the archives and finally turn it into a spec commercial.\n\ndead ideas can come back to life, too."],
+    media:[{type:'video',vimeoId:'1252271902',label:'Ozon — Ozonbiepocalypse (spec commercial)'}]
+  },
   setka:{
     title:'setka. career jungle',
     role:'role: senior art director',
@@ -1174,7 +1180,7 @@ function showWorksList(){
   worksWindow.hidden=false;
   setkaCase.hidden=true;
   scene='empty';
-  comingNext.textContent='Selected works. Seventeen projects are available.';
+  comingNext.textContent='Selected works. Eighteen projects are available.';
   if(window.innerWidth<=900)window.scrollTo({top:0,behavior:'instant'});
   startWindowDotWave(worksWindow);
 }
@@ -1344,6 +1350,7 @@ function bindCaseRow(rowId,previewId,projectKey){
   mobilePreview.addEventListener('click',()=>showProjectCase(projectKey));
 }
 bindCaseRow('openSetka','setkaHoverPreview','setka');
+bindCaseRow('openOzon','ozonHoverPreview','ozon');
 bindCaseRow('openLitres','litresHoverPreview','litres');
 bindCaseRow('openDodo','dodoHoverPreview','dodo');
 bindCaseRow('openDodoMath','dodoMathHoverPreview','dodoMath');
@@ -1384,7 +1391,7 @@ document.getElementById('mobileStageLogo').addEventListener('click',function(){a
 document.getElementById('mobileWorksBack').addEventListener('click',returnHomeWithLetters);
 document.getElementById('mobileCaseBack').addEventListener('click',backToWorksWithLetters);
 document.getElementById('worksClose').addEventListener('click',returnHomeWithLetters);
-const projectOrder=['litres','setka','kion','mitchmeHalloween','triazavirin','dodoMath','dixy','shortShotFest','kazakhstan','taezhnyDar','akademichesky','dodo','mitchme','avionero','donorsearch','mitchmeDogsFirst','mikenco'];
+const projectOrder=['ozon','litres','setka','kion','mitchmeHalloween','triazavirin','dodoMath','dixy','shortShotFest','kazakhstan','taezhnyDar','akademichesky','dodo','mitchme','avionero','donorsearch','mitchmeDogsFirst','mikenco'];
 function stepCaseMedia(direction){
   if(caseMedia.length===1){
     const index=projectOrder.indexOf(activeProject);

@@ -9,9 +9,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="preload" href="assets/works-folder.webp" as="image" type="image/webp">
   <link rel="preload" href="assets/salatic-portrait.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="styles.css?v=20261122-portrait-full-red-palette">
-  <script src="script.js?v=20261122-portrait-full-red-palette" defer></script>
-  <script src="locale.js?v=20261113-bonya-full-bio-kicks" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261203-ozon-spec">
+  <script src="script.js?v=20261203-ozon-spec" defer></script>
+  <script src="locale.js?v=20261203-ozon-spec" defer></script>
 </head>
 <body>
   <main class="viewport" id="viewport">
@@ -90,6 +90,10 @@
           </header>
           <div class="works-columns" aria-hidden="true"><span>file name</span><span>role</span></div>
           <div class="works-list">
+            <button class="works-file" type="button" id="openOzon" data-role="director" aria-label="Open Ozon Ozombie Apocalypse spec commercial">
+              <span class="works-filename"><svg viewBox="0 0 24 29" aria-hidden="true"><path d="M3 1H15L22 8V28H3Z M15 1V8H22" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="m9 15 8 4-8 4z" fill="currentColor"/></svg>ozon_ozonbiepocalypse.mov</span>
+              <span>director</span><span class="works-arrow" aria-hidden="true">↗</span>
+            </button>
             <button class="works-file" type="button" id="openLitres" aria-label="Open Litres Discover New Releases First">
               <span class="works-filename"><svg viewBox="0 0 24 29" aria-hidden="true"><path d="M3 1H15L22 8V28H3Z M15 1V8H22" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="m9 15 8 4-8 4z" fill="currentColor"/></svg>litres_new_releases.mov</span>
               <span>sr. art director</span><span class="works-arrow" aria-hidden="true">↗</span>
@@ -159,9 +163,12 @@
               <span>sr. art director</span><span class="works-arrow" aria-hidden="true">↗</span>
             </button>
           </div>
-          <footer class="works-footer"><span>17 files</span><span>select file to open ↗</span></footer>
+          <footer class="works-footer"><span>18 files</span><span>select file to open ↗</span></footer>
         </section>
 
+        <div class="works-hover-preview" id="ozonHoverPreview" aria-hidden="true">
+          <img src="assets/ozon-hover.webp" width="1280" height="720" alt="" loading="lazy" draggable="false" onerror="this.onerror=null;this.src='https://vumbnail.com/1252271902.jpg'">
+        </div>
         <div class="works-hover-preview" id="setkaHoverPreview" aria-hidden="true">
           <img src="assets/setka-hover.webp" width="1280" height="720" alt="" loading="lazy" draggable="false" onerror="this.onerror=null;this.src='assets/setka-kv-01.webp'">
         </div>

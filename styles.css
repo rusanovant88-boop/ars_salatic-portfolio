@@ -1940,3 +1940,6 @@ button.works-dot:focus-visible::after {opacity:1}
     animation:none!important;
   }
 }
+
+/* Ozon spec: retain the four paragraphs of the supplied case layout. */
+.work-case[data-project="ozon"] #caseContribution {white-space:pre-line}
