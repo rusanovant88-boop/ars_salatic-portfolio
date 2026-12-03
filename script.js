@@ -858,7 +858,10 @@ const projects={
     title:"ozon — ozonbiepocalypse",
     role:'role: director',
     paragraphs:["three years ago, we pitched a black friday commercial to ozon called “ozonbie apocalypse.”","products coming to life, a city under siege, four locations. with traditional production, the apocalypse would have started with the budget.","with the rise of ai filmmaking, we decided to bring this idea out of the archives and finally turn it into a spec commercial.\n\ndead ideas can come back to life, too."],
-    media:[{type:'video',vimeoId:'1252271902',label:'Ozon — Ozonbiepocalypse (spec commercial)'}]
+    media:[
+      {type:'video',vimeoId:'1252271902',label:'Ozon — Ozonbiepocalypse (spec commercial)'},
+      {type:'kv',image:'assets/ozon-print-01.webp',label:'Ozon — Print 01'}
+    ]
   },
   setka:{
     title:'setka. career jungle',
