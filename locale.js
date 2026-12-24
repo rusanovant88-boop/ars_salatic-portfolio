@@ -3,6 +3,7 @@
 (function initSalaticLanguages(){
   'use strict';
   const russianProjects={
+  "nachorr": {"title":"NACHORR — Ignites Your Fire","role":"роль: режиссер","paragraphs":["Нашему герою для счастья не хватает всего одной искры. И согласитесь, когда весь район дышит огнем, а ты один стоишь со спичками, поневоле начинаешь сомневаться в себе.","А началась эта история, как ни странно, с рекламного штампа. Слёзы, дым из ушей, огонь изо рта – классика рекламы острых чипсов. Мы решили придумать мир, в котором привычный спецэффект стал естественной способностью всех, кроме главного героя.","Так появился вымышленный бренд острых чипсов NACHORR, для которого мы с помощью нейросетей создали новогодний ролик."]},
   "ozon": {"title":"ozon — ozonbiepocalypse","role":"роль: режиссер","paragraphs":["Три года назад мы принесли Ozon идею ролика к Черной пятнице под названием «Озонбиапокалипсис».","Ожившие товары захватывают город, действие разворачивается в четырех локациях. При традиционном продакшне апокалипсис начался бы уже на этапе составления сметы.","С развитием AI-продакшна мы решили достать эту идею из архива и наконец превратить ее в спек-ролик.\n\nМертвые идеи тоже умеют оживать."]},
   "setka": {
     "title": "setka. карьерные джунгли",
@@ -196,7 +197,7 @@
       el.textContent=isDirector?(ru?'режиссер':'director'):(ru?'ст. арт-директор':'sr. art director');
     });
     const footer=document.querySelectorAll('.works-footer span');
-    footer.forEach((el,i)=>el.textContent=ru?['18 файлов','выбери файл ↗'][i]:en.footer[i]);
+    footer.forEach((el,i)=>el.textContent=ru?['19 файлов','выбери файл ↗'][i]:en.footer[i]);
     setText('#mobileWorksBack',ru?'← назад':en.back);
     setText('#mobileCaseBack',ru?'← к работам':en.backCase);
     setText('#caseBack',ru?'← к работам':en.caseBack);
@@ -218,7 +219,7 @@
     ];
     for(const [sel,attr,key] of attrs){const el=get(sel);if(el)el.setAttribute(attr,uiStrings[key]);}
     const rowMap={
-      openOzon:'ozon',openLitres:'litres',openSetka:'setka',openKion:'kion',
+      openNachorr:'nachorr',openOzon:'ozon',openLitres:'litres',openSetka:'setka',openKion:'kion',
       openTriazavirin:'triazavirin',openDodoMath:'dodoMath',openDixy:'dixy',
       openKazakhstan:'kazakhstan',openAkademichesky:'akademichesky',openDodo:'dodo',
       openAvionero:'avionero',openMikenco:'mikenco',openMitchme:'mitchme',

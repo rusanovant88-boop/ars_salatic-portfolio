@@ -1943,3 +1943,6 @@ button.works-dot:focus-visible::after {opacity:1}
 
 /* Ozon spec: retain the four paragraphs of the supplied case layout. */
 .work-case[data-project="ozon"] #caseContribution {white-space:pre-line}
+
+/* Preserve the opening line and paragraph break in NACHORR's English case. */
+.work-case[data-project="nachorr"] #caseIntro {white-space:pre-line}

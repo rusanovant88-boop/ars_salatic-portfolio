@@ -854,6 +854,15 @@ caseStage.addEventListener('click',function(event){
 let casePage=0;
 let activeProject='setka';
 const projects={
+  nachorr:{
+    title:"NACHORR — Ignites Your Fire",
+    role:'role: director',
+    paragraphs:["They say the holidays are a time when dreams come true.\n\nAll our hero needs is a little spark. And when everyone in your neighborhood breathes fire and you’re the only one relying on a box of matches, it’s hard not to start doubting yourself.","Oddly enough, this story began with an advertising cliché. Tears, smoke coming out of your ears, fire shooting from your mouth. The classics of spicy chip advertising. We imagined a world where that familiar special effect was a natural ability everyone had, except our main character.","That’s how NACHORR, a fictional spicy chip brand, came to life in a holiday spec commercial created using AI."],
+    media:[
+      {type:'video',vimeoId:'1257768798',label:'NACHORR — Ignites Your Fire (spec commercial)'},
+      {type:'kv',image:'assets/nachorr-cover.webp',label:'NACHORR — Print 01'}
+    ]
+  },
   ozon:{
     title:"ozon — ozonbiepocalypse",
     role:'role: director',
@@ -1183,7 +1192,7 @@ function showWorksList(){
   worksWindow.hidden=false;
   setkaCase.hidden=true;
   scene='empty';
-  comingNext.textContent='Selected works. Eighteen projects are available.';
+  comingNext.textContent='Selected works. Nineteen projects are available.';
   if(window.innerWidth<=900)window.scrollTo({top:0,behavior:'instant'});
   startWindowDotWave(worksWindow);
 }
@@ -1353,6 +1362,7 @@ function bindCaseRow(rowId,previewId,projectKey){
   mobilePreview.addEventListener('click',()=>showProjectCase(projectKey));
 }
 bindCaseRow('openSetka','setkaHoverPreview','setka');
+bindCaseRow('openNachorr','nachorrHoverPreview','nachorr');
 bindCaseRow('openOzon','ozonHoverPreview','ozon');
 bindCaseRow('openLitres','litresHoverPreview','litres');
 bindCaseRow('openDodo','dodoHoverPreview','dodo');
@@ -1394,7 +1404,7 @@ document.getElementById('mobileStageLogo').addEventListener('click',function(){a
 document.getElementById('mobileWorksBack').addEventListener('click',returnHomeWithLetters);
 document.getElementById('mobileCaseBack').addEventListener('click',backToWorksWithLetters);
 document.getElementById('worksClose').addEventListener('click',returnHomeWithLetters);
-const projectOrder=['ozon','litres','setka','kion','mitchmeHalloween','triazavirin','dodoMath','dixy','shortShotFest','kazakhstan','taezhnyDar','akademichesky','dodo','mitchme','avionero','donorsearch','mitchmeDogsFirst','mikenco'];
+const projectOrder=['nachorr','ozon','litres','setka','kion','mitchmeHalloween','triazavirin','dodoMath','dixy','shortShotFest','kazakhstan','taezhnyDar','akademichesky','dodo','mitchme','avionero','donorsearch','mitchmeDogsFirst','mikenco'];
 function stepCaseMedia(direction){
   if(caseMedia.length===1){
     const index=projectOrder.indexOf(activeProject);
